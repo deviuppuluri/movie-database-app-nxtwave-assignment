@@ -1,8 +1,59 @@
-.empty-view-container,
+.route-page-body {
+  padding: 24px 32px;
+  max-width: 1320px;
+  margin: 0 auto;
+  min-height: 75vh;
+}
+
 .loader-container {
-  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 65vh;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  list-style-type: none;
+}
+
+.p-0 {
+  padding: 0;
+}
+
+.ms-0 {
+  margin-left: 0;
+}
+
+.me-0 {
+  margin-right: 0;
+}
+
+.mt-3 {
+  margin-top: 16px;
+}
+
+.empty-view-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  min-height: 60vh;
+  text-align: center;
+  color: #032541;
+  gap: 10px;
+}
+
+.empty-view-container h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.empty-view-container p {
+  font-size: 16px;
+  color: #475569;
+  margin: 0;
 }

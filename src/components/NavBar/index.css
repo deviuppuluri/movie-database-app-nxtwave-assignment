@@ -1,49 +1,113 @@
 .navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   background-color: #032541;
+  padding: 14px 32px;
+  color: #ffffff;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 .logo-container {
-  background-image: linear-gradient(to right, #8fcea1, #03b3e3);
-  text-decoration: none;
-  border-radius: 8px;
+  display: flex;
+  align-items: center;
 }
 
 .page-logo {
+  color: #01b4e4;
+  font-size: 26px;
+  font-weight: 700;
   margin: 0;
-  font-family: 'Roboto';
-  font-weight: 600;
-  font-size: 28px;
-  color: #032541;
-  letter-spacing: 1px;
-  line-height: 38px;
-  padding: 0 5px;
+  letter-spacing: 0.5px;
+}
+
+.ms-auto {
+  margin-left: auto;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.order-1 {
+  order: 1;
+}
+
+.ms-3 {
+  margin-left: 24px;
+}
+
+.me-2 {
+  margin-right: 10px;
+}
+
+.p-0 {
+  padding: 0;
+}
+
+.mb-0 {
+  margin-bottom: 0;
 }
 
 .nav-items-list {
-  list-style: none;
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  gap: 24px;
 }
 
 .nav-item {
-  margin-left: 25px;
+  display: flex;
+  align-items: center;
 }
 
 .nav-link {
+  color: #ffffff;
   text-decoration: none;
-  color: #fff !important;
-  font-family: 'Roboto';
-  font-weight: 500;
   font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #01b4e4;
 }
 
 .search-input {
-  outline: none;
-  border: 1px solid #fff;
-  background-color: transparent;
-  padding: 4px 12px 7px;
-  font-weight: 400;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #1e3a5f;
+  background-color: #ffffff;
+  color: #0f172a;
   font-size: 14px;
-  font-family: Arial, sans-serif;
-  font-style: italic;
-  color: #acacac;
-  min-width: 250px;
+  outline: none;
+  width: 220px;
+}
+
+.search-input:focus {
+  border-color: #01b4e4;
+  box-shadow: 0 0 0 2px rgba(1, 180, 228, 0.25);
+}
+
+.btn-outline-info {
+  background-color: transparent;
+  color: #01b4e4;
+  border: 1px solid #01b4e4;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-info:hover {
+  background-color: #01b4e4;
+  color: #ffffff;
 }
